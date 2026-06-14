@@ -1,0 +1,12 @@
+in_X1 = sw3;
+in_X2 = sw2;
+in_X3 = sw1;
+in_X4 = sw0;
+
+out_a0 = segd0.a_on;
+out_b0 = segd0.b_on;
+out_c0 = segd0.c_on;
+out_d0 = segd0.d_on;
+out_e0 = segd0.e_on;
+out_f0 = segd0.f_on;
+out_g0 = segd0.g_on;
